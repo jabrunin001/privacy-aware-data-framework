@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
+.idea/
+.vscode/
+*.egg-info/
+data/duckdb/
+data/vault/
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/logs/
+policies/pii_policy.generated.yml

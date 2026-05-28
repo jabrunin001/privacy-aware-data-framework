@@ -1,0 +1,8 @@
+[project]
+name = "privacy-aware-data-framework"
+version = "0.1.0"
+description = "GDPR/CCPA-by-design data engineering on dbt + DuckDB"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
