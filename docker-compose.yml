@@ -1,0 +1,41 @@
+services:
+  marquez_db:
+    image: postgres:14
+    container_name: padf-marquez-db
+    environment:
+      POSTGRES_DB: marquez
+      POSTGRES_USER: marquez
+      POSTGRES_PASSWORD: marquez
+    volumes:
+      - marquez_pg:/var/lib/postgresql/data
+
+  marquez:
+    image: marquezproject/marquez:0.49.0
+    container_name: padf-marquez
+    ports:
+      - "5000:5000"
+      - "5001:5001"
+    environment:
+      MARQUEZ_PORT: 5000
+      MARQUEZ_ADMIN_PORT: 5001
+      MARQUEZ_DB_HOST: marquez_db
+      MARQUEZ_DB_PORT: 5432
+      MARQUEZ_DB_NAME: marquez
+      MARQUEZ_DB_USER: marquez
+      MARQUEZ_DB_PASSWORD: marquez
+    depends_on:
+      - marquez_db
+
+  marquez_web:
+    image: marquezproject/marquez-web:0.49.0
+    container_name: padf-marquez-web
+    ports:
+      - "3001:3000"
+    environment:
+      MARQUEZ_HOST: marquez
+      MARQUEZ_PORT: 5000
+    depends_on:
+      - marquez
+
+volumes:
+  marquez_pg:

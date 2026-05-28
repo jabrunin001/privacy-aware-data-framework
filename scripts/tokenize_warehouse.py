@@ -3,6 +3,7 @@ import duckdb
 import yaml
 from pathlib import Path
 from src.vault.tokenizer import Vault
+from src.lineage.emit import emit_complete
 
 
 def main():
@@ -33,6 +34,13 @@ def main():
 
     con.close()
     vault.close()
+
+    # Emit tokenization step lineage
+    emit_complete(
+        'tokenize_warehouse',
+        inputs=['raw.customers', 'raw.orders', 'raw.support_tickets'],
+        outputs=['tokenized.customers', 'tokenized.orders', 'tokenized.support_tickets']
+    )
 
 
 if __name__ == "__main__":

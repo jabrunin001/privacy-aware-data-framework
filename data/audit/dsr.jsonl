@@ -1,0 +1,7 @@
+{"customer_id": "c_00000", "table": "raw.customers", "action": "delete", "rows_affected": 1, "outcome": "ok", "logged_at": "2026-05-28T22:30:42.157596+00:00"}
+{"customer_id": "c_00000", "table": "raw.orders", "action": "delete", "rows_affected": 2, "outcome": "ok", "logged_at": "2026-05-28T22:30:42.163260+00:00"}
+{"customer_id": "c_00000", "table": "raw.support_tickets", "action": "delete", "rows_affected": 1, "outcome": "ok", "logged_at": "2026-05-28T22:30:42.167254+00:00"}
+{"customer_id": "c_00000", "table": "tokenized.customers", "action": "delete", "rows_affected": 1, "outcome": "ok", "logged_at": "2026-05-28T22:30:42.172253+00:00"}
+{"customer_id": "c_00000", "table": "tokenized.orders", "action": "delete", "rows_affected": 2, "outcome": "ok", "logged_at": "2026-05-28T22:30:42.178254+00:00"}
+{"customer_id": "c_00000", "table": "tokenized.support_tickets", "action": "delete", "rows_affected": 1, "outcome": "ok", "logged_at": "2026-05-28T22:30:42.181785+00:00"}
+{"customer_id": "c_00000", "table": "analytics.fct_customer_lifetime", "action": "delete", "rows_affected": 1, "outcome": "ok", "logged_at": "2026-05-28T22:30:42.185784+00:00"}
