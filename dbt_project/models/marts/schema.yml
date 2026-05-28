@@ -1,0 +1,25 @@
+version: 2
+
+models:
+  - name: fct_customer_lifetime
+    description: "Customer LTV mart. PII columns must be tokens, never raw."
+    columns:
+      - name: customer_id
+        tests:
+          - not_null
+          - unique
+      - name: email
+        description: "Token. Should NEVER look like a real email."
+        tests:
+          - not_null
+          - dbt_utils.expression_is_true:
+              expression: "LIKE 'tok_%'"
+      - name: country
+        tests:
+          - not_null
+      - name: total_orders
+        tests:
+          - not_null
+      - name: total_spend
+        tests:
+          - not_null
