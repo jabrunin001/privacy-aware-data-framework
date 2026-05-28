@@ -1,0 +1,8 @@
+padf:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: C:\Users\jtb2096\Projects\Personal\privacy-aware-data-framework\data\duckdb\warehouse.duckdb
+      threads: 4
+      schema: analytics

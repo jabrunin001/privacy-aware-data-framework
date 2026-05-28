@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: tokenized
+    description: "PII-tokenized version of the raw schema; dbt only ever reads from here."
+    tables:
+      - name: customers
+      - name: orders
+      - name: support_tickets
