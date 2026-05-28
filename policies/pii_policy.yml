@@ -1,0 +1,43 @@
+version: 1
+tables:
+  customers:
+    columns:
+      email:
+        pii_type: email
+        tier: restricted
+        access_roles: [data_eng, support_lead]
+        retention_days: 365
+      phone:
+        pii_type: phone
+        tier: restricted
+        access_roles: [data_eng, support_lead]
+        retention_days: 365
+      full_name:
+        pii_type: name
+        tier: restricted
+        access_roles: [data_eng, support_lead]
+        retention_days: 365
+      address:
+        pii_type: address
+        tier: restricted
+        access_roles: [data_eng, support_lead]
+        retention_days: 365
+      dob:
+        pii_type: dob
+        tier: restricted
+        access_roles: [data_eng, support_lead]
+        retention_days: 365
+  orders:
+    columns:
+      email:
+        pii_type: email
+        tier: restricted
+        access_roles: [data_eng, support_lead]
+        retention_days: 365
+  support_tickets:
+    columns:
+      body:
+        pii_type: name_in_free_text
+        tier: sensitive
+        access_roles: [data_eng]
+        retention_days: 365
